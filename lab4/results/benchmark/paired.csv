@@ -1,0 +1,5 @@
+﻿instance,ga_repair_better,equal,greedy_better
+small,0,20,10
+base,0,5,25
+large,0,16,14
+dense,0,30,0
